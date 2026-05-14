@@ -1,0 +1,4 @@
+101 Delhi Mumbai 09:00 4000 49 49 1
+102 Delhi Mumbai 11:00 4000 50 49 2
+103 Delhi Mumbai 14:00 4000 50 50 1
+104 Delhi Mumbai 18:00 4000 50 50 1

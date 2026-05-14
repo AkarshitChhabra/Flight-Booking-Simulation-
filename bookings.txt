@@ -1,0 +1,54 @@
+--------------------------------------------
+Booking ID    : BK001
+Flight No     : AI102
+Passenger     : qwd
+Age           : 0
+Email         : 
+From          : Delhi
+To            : Mumbai
+Departure     : 14:00
+Date          : 12/12/12
+Seat No       : 50
+Price         : Rs. 4200
+--------------------------------------------
+--------------------------------------------
+Booking ID    : BK002
+Flight No     : AI101
+Passenger     : asd
+Age           : 12
+Email         : sdf
+From          : Delhi
+To            : Mumbai
+Departure     : 08:00
+Date          : 30/4/2026
+Seat No       : 16
+Price         : Rs. 4500
+--------------------------------------------
+Flight No     : AI101
+Passenger     : hh
+Age           : 78
+From          : Delhi
+To            : Mumbai
+Departure     : 08:00
+Date          : 30/4/2025
+Seat No       : 17
+Price         : Rs. 4500
+Flight No     : AI101
+Passenger     : g
+Age           : 0
+From          : Delhi
+To            : Mumbai
+Departure     : 08:00
+Date          : 30/4/7777
+Seat No       : 18
+Price         : Rs. 4500
+Flight No     : 102
+Passenger     : sfadf
+Age           : 2
+From          : Delhi
+To            : Mumbai
+Departure     : 11:00
+Date          : 12/12/2007
+Seat No       : 1
+Price         : Rs. 4000
+
